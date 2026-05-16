@@ -1,0 +1,4 @@
+[INFO] IIS Service Running
+[INFO] CPU Usage Normal
+[WARNING] Disk Space 80%
+[INFO] VM Health Check Completed
